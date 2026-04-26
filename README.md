@@ -49,6 +49,7 @@ Designed to be scalable, maintainable, and production-ready.
 
 ## This project follows Clean Architecture principles to ensure scalability and separation of concerns.
 
+```
 lib/
 ├── app/
 │ ├── core/
@@ -91,8 +92,7 @@ lib/
 │ │
 │ ├── main.dart
 │ └── shop.dart
-
----
+```
 
 ---
 
