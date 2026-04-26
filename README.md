@@ -47,7 +47,7 @@ Designed to be scalable, maintainable, and production-ready.
 
 ## 🏗 Project Structure
 
-## This project follows Clean Architecture principles to ensure scalability and separation of concerns.
+### This project follows Clean Architecture principles to ensure scalability and separation of concerns.
 
 ```
 lib/
@@ -111,7 +111,7 @@ lib/
 - Flutter
 - Dart
 - Supabase (Backend & Auth)
-- Firebase (Notifications - planned/partial)
+- Firebase (Notifications)
 - BLoC / Cubit
 - REST APIs
 
@@ -121,7 +121,16 @@ lib/
 
 Follow these steps to run the project locally:
 
-### 1️⃣ Clone the repository
+1️⃣ Clone the repository
 
-`bash
-git clone https://github.com/abdalrehmanOmairy/TStore.git
+https://github.com/abdalrehmanOmairy/TStore.git
+
+2️⃣ Navigate to the project folder
+
+cd flutter-TStore
+
+3️⃣ Install dependencies
+
+flutter pub get
+
+4️⃣ Run the application
